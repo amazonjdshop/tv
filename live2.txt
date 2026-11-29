@@ -76,7 +76,7 @@ CCTV-9,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-9_4/in
 CCTV-9,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-9_5/index.m3u8
 CCTV-9,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-9_6/index.m3u8
 CCTV-9,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-9_7/index.m3u8
-CCTV-10,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-10/index.m3u8
+CCTV-10,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-10/index.m3u8?js=huaren.js&stream=CCTV10_MG&id=544
 CCTV-10,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-10_1/index.m3u8
 CCTV-10,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-10_2/index.m3u8
 CCTV-10,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-10_3/index.m3u8
@@ -250,6 +250,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 湖北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖北卫视_4/index.m3u8
 湖北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖北卫视_5/index.m3u8
 湖北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖北卫视_6/index.m3u8
+湖北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖北卫视_7/index.m3u8
 四川卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/四川卫视/index.m3u8?js=huaren.js&stream=nsichuan&id=614
 四川卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/四川卫视_1/index.m3u8
 四川卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/四川卫视_2/index.m3u8
@@ -269,6 +270,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 河南卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河南卫视_2/index.m3u8
 河南卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河南卫视_3/index.m3u8
 河南卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河南卫视_4/index.m3u8
+河南卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河南卫视_5/index.m3u8
 天津卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/天津卫视/index.m3u8?js=huaren.js&stream=ntianjing&id=551
 天津卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/天津卫视_1/index.m3u8
 天津卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/天津卫视_2/index.m3u8
@@ -352,10 +354,8 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 厦门卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/厦门卫视/index.m3u8
 厦门卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/厦门卫视_1/index.m3u8
 厦门卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/厦门卫视_2/index.m3u8
-厦门卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/厦门卫视_3/index.m3u8
 大湾区卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/大湾区卫视/index.m3u8
 大湾区卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/大湾区卫视_1/index.m3u8
-大湾区卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/大湾区卫视_2/index.m3u8
 宁夏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/宁夏卫视/index.m3u8
 宁夏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/宁夏卫视_1/index.m3u8
 宁夏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/宁夏卫视_2/index.m3u8
@@ -365,6 +365,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 宁夏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/宁夏卫视_6/index.m3u8
 宁夏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/宁夏卫视_7/index.m3u8
 山东教育卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/山东教育卫视/index.m3u8
+山东教育卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/山东教育卫视_1/index.m3u8
 山西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/山西卫视/index.m3u8
 山西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/山西卫视_1/index.m3u8
 山西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/山西卫视_2/index.m3u8
@@ -399,6 +400,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 江西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/江西卫视_4/index.m3u8
 江西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/江西卫视_5/index.m3u8
 江西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/江西卫视_6/index.m3u8
+江西卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/江西卫视_7/index.m3u8
 河北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河北卫视/index.m3u8
 河北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河北卫视_1/index.m3u8
 河北卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/河北卫视_2/index.m3u8
@@ -423,7 +425,6 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 西藏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视_4/index.m3u8
 西藏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视_5/index.m3u8
 西藏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视_6/index.m3u8
-西藏卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视_7/index.m3u8
 西藏卫视藏语台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视藏语台/index.m3u8
 西藏卫视藏语台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西藏卫视藏语台_1/index.m3u8
 贵州卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/贵州卫视/index.m3u8
@@ -433,6 +434,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 贵州卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/贵州卫视_4/index.m3u8
 贵州卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/贵州卫视_5/index.m3u8
 贵州卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/贵州卫视_6/index.m3u8
+贵州卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/贵州卫视_7/index.m3u8
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视/index.m3u8
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_1/index.m3u8
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_2/index.m3u8
@@ -440,6 +442,7 @@ CGTN阿语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CGTN阿
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_4/index.m3u8
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_5/index.m3u8
 青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_6/index.m3u8
+青海卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青海卫视_7/index.m3u8
 港澳台,#genre#
 翡翠台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/翡翠台/index.m3u8?js=huaren.js&stream=feicuitai&id=569
 翡翠台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/翡翠台_1/index.m3u8
@@ -517,6 +520,7 @@ HOY TV,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/HOY TV/inde
 亚洲武侠,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/亚洲武侠_1/index.m3u8
 人间卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/人间卫视/index.m3u8
 人间卫视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/人间卫视_1/index.m3u8
+千禧经典台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/千禧经典台/index.m3u8
 原住民族电视台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/原住民族电视台/index.m3u8
 天映电影,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/天映电影/index.m3u8
 天映频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/天映频道/index.m3u8
@@ -547,6 +551,8 @@ HOY TV,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/HOY TV/inde
 ABN华语台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/ABN华语台/index.m3u8
 Astro AEC,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Astro AEC/index.m3u8
 Astro AOD,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Astro AOD/index.m3u8
+Astro AOD,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Astro AOD_1/index.m3u8
+Astro AOD,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Astro AOD_2/index.m3u8
 astro AOD,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/astro AOD/index.m3u8
 astro AWANI,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/astro AWANI/index.m3u8
 Astro 欢喜台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Astro 欢喜台/index.m3u8
@@ -602,9 +608,8 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 徐州新闻,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/徐州新闻/index.m3u8
 徐州经济,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/徐州经济/index.m3u8
 镇江新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/镇江新闻综合/index.m3u8
+句容党建,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/句容党建/index.m3u8
 句容生活,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/句容生活/index.m3u8
-武进新闻,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/武进新闻/index.m3u8
-武进生活,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/武进生活/index.m3u8
 浙江国际频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/浙江国际频道/index.m3u8
 浙江国际频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/浙江国际频道_1/index.m3u8
 浙江国际频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/浙江国际频道_2/index.m3u8
@@ -628,6 +633,7 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 浙江钱江都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/浙江钱江都市/index.m3u8
 浙江钱江都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/浙江钱江都市_1/index.m3u8
 嘉兴新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/嘉兴新闻综合/index.m3u8
+嘉兴新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/嘉兴新闻综合_1/index.m3u8
 海宁新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/海宁新闻综合/index.m3u8
 象山综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/象山综合/index.m3u8
 钱江都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/钱江都市/index.m3u8
@@ -650,11 +656,9 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 湖南娱乐,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南娱乐/index.m3u8
 湖南娱乐,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南娱乐_1/index.m3u8
 湖南爱晚,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南爱晚/index.m3u8
-湖南爱晚,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南爱晚_1/index.m3u8
 湖南电视剧,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南电视剧_1/index.m3u8
 湖南经视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南经视/index.m3u8
 湖南都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南都市/index.m3u8
-湖南都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/湖南都市_1/index.m3u8
 荆门新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/荆门新闻综合/index.m3u8
 青岛影视,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青岛影视/index.m3u8
 青岛影视资讯,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/青岛影视资讯/index.m3u8
@@ -706,7 +710,6 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 哈尔滨新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/哈尔滨新闻综合/index.m3u8
 哈尔滨资讯,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/哈尔滨资讯/index.m3u8
 七台河新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/七台河新闻综合/index.m3u8
-陕西秦腔,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/陕西秦腔/index.m3u8
 陕西银龄,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/陕西银龄/index.m3u8
 西安新闻,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西安新闻/index.m3u8
 西安都市,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西安都市/index.m3u8
@@ -771,7 +774,7 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 广德生活,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/广德生活/index.m3u8
 延边2,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/延边2/index.m3u8
 张掖新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/张掖新闻综合/index.m3u8
-怀仁综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/怀仁综合/index.m3u8
+德化电视台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/德化电视台/index.m3u8
 敦化一套,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/敦化一套/index.m3u8
 新沂新闻,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/新沂新闻/index.m3u8
 新沂生活,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/新沂生活/index.m3u8
@@ -795,18 +798,15 @@ Viutv,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/Viutv_1/inde
 潮州公共,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/潮州公共/index.m3u8
 甘南县综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/甘南县综合/index.m3u8
 甘孜综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/甘孜综合/index.m3u8
-白银综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/白银综合/index.m3u8
 祁门综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/祁门综合/index.m3u8
 营山电视台,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/营山电视台/index.m3u8
 衡阳新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/衡阳新闻综合/index.m3u8
-西峰综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/西峰综合/index.m3u8
 通化县,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/通化县/index.m3u8
 通辽新闻综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/通辽新闻综合/index.m3u8
 都市青春,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/都市青春/index.m3u8
 铜梁综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/铜梁综合/index.m3u8
 长影频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/长影频道/index.m3u8
 长白朝语,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/长白朝语/index.m3u8
-阳曲综合,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/阳曲综合/index.m3u8
 集安新闻,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/集安新闻/index.m3u8
 龙井,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/龙井/index.m3u8
 影视剧场,#genre#
@@ -831,9 +831,9 @@ CHC高清电影,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CH
 倩女幽魂妖魔道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/倩女幽魂妖魔道/index.m3u8
 倩女幽魂道道道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/倩女幽魂道道道/index.m3u8
 我是特种兵之利刃出鞘,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/我是特种兵之利刃出鞘/index.m3u8
-新三国（斗鱼）,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/新三国（斗鱼）/index.m3u8
 欢笑剧场,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/欢笑剧场/index.m3u8
 欢腾购物,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/欢腾购物/index.m3u8
+爱情公寓（斗鱼）,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/爱情公寓（斗鱼）/index.m3u8
 狂飙,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/狂飙/index.m3u8
 电视剧频道,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/电视剧频道/index.m3u8
 知否知否,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/知否知否/index.m3u8
@@ -868,7 +868,6 @@ AMC Thrillers,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/AMC 
 AMC Thrillers,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/AMC Thrillers_2/index.m3u8
 American Crimes,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/American Crimes/index.m3u8
 American Crimes,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/American Crimes_1/index.m3u8
-American Horrors,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/American Horrors/index.m3u8
 ARTFLIX Movie Classics,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/ARTFLIX Movie Classics/index.m3u8
 At the Movies,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/At the Movies/index.m3u8
 AVASERIES,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/AVASERIES/index.m3u8
@@ -1208,6 +1207,7 @@ UrbanMusic,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/UrbanMu
 金鹰卡通,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/金鹰卡通/index.m3u8
 金鹰卡通,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/金鹰卡通_1/index.m3u8
 金鹰卡通,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/金鹰卡通_2/index.m3u8
+金鹰卡通,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/金鹰卡通_3/index.m3u8
 CCTV-14少儿,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-14少儿/index.m3u8
 CCTV-14少儿,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-14少儿_1/index.m3u8
 CCTV-14少儿,https://round-snowflake-2d83.linda11-28-2022.workers.dev/live/CCTV-14少儿_2/index.m3u8
