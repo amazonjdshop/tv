@@ -91,7 +91,7 @@ async function ensureCookie(force = false) {
     cookiePromise = (async () => {
         if (force) lastForceCookie = Date.now();
         try {
-            const url = "https://uvod-t4.vercel.app/huavod/cookie" + (force ? "?force=1" : "");
+            const url = "https://uvod-t4-beta.vercel.app/huavod/cookie" + (force ? "?force=1" : "");
             const res = await req(url, { headers: { "User-Agent": DEFAULT_HEADERS["User-Agent"] }, timeout: 6000 });
             const json = parseJson(textOf(res));
             if (json && json.cookie && json.cookie.includes("user_check=")) {

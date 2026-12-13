@@ -42,7 +42,7 @@
       "key": "20261101优视频_t4",
       "name": "🇺🇸 湾区·粤语原声专线2",
       "type": 4,
-      "api": "https://uvod-t4.vercel.app",
+      "api": "https://uvod-t4-beta.vercel.app",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -87,7 +87,7 @@
       "key": "20261029华视影院",
       "name": "🇺🇸 华盛顿·华视专线",
       "type": 3,
-      "api": "./js/huavod.js?v=20261127",
+      "api": "./js/huavod.js?v=20261212",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
