@@ -15,7 +15,7 @@
       "key": "20261010独播库_js",
       "name": "🇺🇸 纽约·超清专线",
       "type": 3,
-      "api": "./js/独播库.js?v=20261021",
+      "api": "./js/独播库.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -24,7 +24,7 @@
       "key": "20261010瓜子影视",
       "name": "🇺🇸 洛杉矶·极速专线",
       "type": 3,
-      "api": "./js/guazi.js?v=20261127",
+      "api": "./js/guazi.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -51,7 +51,7 @@
       "key": "20261010yfsp",
       "name": "🇺🇸 旧金山·旗舰专线",
       "type": 3,
-      "api": "./js/yfsp.js?v=20261124",
+      "api": "./js/yfsp.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -60,7 +60,7 @@
       "key": "20261010欧乐影视_js",
       "name": "🇺🇸 西雅图·蓝光专线",
       "type": 3,
-      "api": "./js/olevod.js?v=20261021",
+      "api": "./js/olevod.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -87,7 +87,7 @@
       "key": "20261029华视影院",
       "name": "🇺🇸 华盛顿·华视专线",
       "type": 3,
-      "api": "./js/huavod.js?v=20261212",
+      "api": "./js/huavod.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -96,7 +96,7 @@
       "key": "20261123_cctv_4k",
       "name": "🇨🇳 CCTV4K超清专区",
       "type": 3,
-      "api": "./js/cctv_4k.js?v=20261123",
+      "api": "./js/cctv_4k.js?v=20261221",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
