@@ -30,19 +30,19 @@
       "filterable": 1
     },
     {
-      "key": "20261011优视频_js",
-      "name": "🇺🇸 湾区·粤语原声专线",
+      "key": "20261101优视频_t4",
+      "name": "🇺🇸 湾区·粤语原声专线2",
       "type": 4,
-      "api": "https://vod.catvod.ggff.net/uvod",
+      "api": "https://uvod-t4-beta.vercel.app",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "20261101优视频_t4",
-      "name": "🇺🇸 湾区·粤语原声专线2",
+      "key": "20261011优视频_js",
+      "name": "🇺🇸 湾区·粤语原声专线",
       "type": 4,
-      "api": "https://uvod-t4-beta.vercel.app",
+      "api": "https://vod.catvod.ggff.net/uvod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
